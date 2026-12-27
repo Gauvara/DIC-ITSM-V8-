@@ -5,9 +5,9 @@
 
 Feel free to reach out!
 
-- **Email:** your-email@example.com
-- **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourusername)
-- **Instagram:** [@yourusername](https://instagram.com/yourusername)
+- **Email:** [aryahermawandev@gmail.com](mailto:aryahermawandev@gmail.com)
+- **LinkedIn:** [Devano Arya](https://www.linkedin.com/in/devano-arya-253055356/)
+- **Instagram:** [@gauvara_maheswara](https://www.instagram.com/gauvara_maheswara/)
 
 ---
 
