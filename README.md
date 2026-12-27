@@ -1,6 +1,18 @@
 # DIC-ITSM V8
 ### Local 2D Digital Image Correlation Analysis and Reporting
 
+## Connect with Me
+
+Feel free to reach out!
+
+- **Email:** your-email@example.com
+- **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourusername)
+- **Instagram:** [@yourusername](https://instagram.com/yourusername)
+
+---
+
+Made with curiosity and code by **Gauvara**.
+
 DIC-ITSM V8 is a Python-based desktop application for **two-dimensional Digital Image Correlation (2D-DIC)**. It provides a local workflow for processing image sequences, calculating displacement and strain fields, characterizing crack-opening and sliding displacement, comparing analysis results, and exporting data and visualizations for engineering evaluation.
 
 The main DIC workflow runs locally on the user's computer. During first-time setup, the application checks the project environment, prepares a Python virtual environment, verifies dependencies, performs optional compiler checks, validates the project directory, and runs a calibration test.
