@@ -1,5 +1,13 @@
-# DIC-ITSM V8
+# DIC-ITSM V1.0.0
 ### Local 2D Digital Image Correlation Analysis and Reporting
+
+## Citation
+
+If you use DIC-ITSM in your research, please cite this software:
+
+**Gauvara. (2026). DIC-ITSM (Version 1.0.0). Zenodo.**
+
+https://doi.org/10.5281/zenodo.25693746
 
 ## Connect with Me
 
@@ -13,13 +21,13 @@ Feel free to reach out!
 
 Made with curiosity and code by **Gauvara**.
 
-DIC-ITSM V8 is a Python-based desktop application for **two-dimensional Digital Image Correlation (2D-DIC)**. It provides a local workflow for processing image sequences, calculating displacement and strain fields, characterizing crack-opening and sliding displacement, comparing analysis results, and exporting data and visualizations for engineering evaluation.
+DIC-ITSM V1.0.0 is a Python-based desktop application for **two-dimensional Digital Image Correlation (2D-DIC)**. It provides a local workflow for processing image sequences, calculating displacement and strain fields, characterizing crack-opening and sliding displacement, comparing analysis results, and exporting data and visualizations for engineering evaluation.
 
 The main DIC workflow runs locally on the user's computer. During first-time setup, the application checks the project environment, prepares a Python virtual environment, verifies dependencies, performs optional compiler checks, validates the project directory, and runs a calibration test.
 
-## What's New in v8 (`DIC_GUIV8`)
+## What's New in V1.0.0 (`DIC_GUIV1.0.0`)
 
-The v8 release introduced a set of refinements to the DIC-ITSM workflow:
+The V1.0.0 release introduced a set of refinements to the DIC-ITSM workflow:
 
 - **Refined Core & GUI:** Improvements to the user interface, ROI handling, subset configuration, image preprocessing, seed points, and crack-analysis modules (`dic2d/`, `dic_engine.py`, and `dic_report.py`).
 - **Direct Video Export:** Generate `.mp4` videos directly from the sequence of analyzed frames to review result progression.
@@ -35,7 +43,7 @@ The v8 release introduced a set of refinements to the DIC-ITSM workflow:
 
 ## Table of Contents
 
-- [What's New in v8](#whats-new-in-v8-dic_guiv8)
+- [What's New in V1.0.0](#whats-new-in-V1.0.0-dic_guiV1.0.0)
 - [Key Features](#key-features)
 - [System Requirements](#system-requirements)
 - [Installation and First-Time Setup](#installation-and-first-time-setup)
@@ -481,4 +489,4 @@ For a reproducible analysis:
 
 ---
 
-**DIC-ITSM V8 — Local 2D Digital Image Correlation Analysis and Reporting**
+**DIC-ITSM V1.0.0 — Local 2D Digital Image Correlation Analysis and Reporting**
