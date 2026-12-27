@@ -5,7 +5,7 @@
 
 If you use DIC-ITSM in your research, please cite this software:
 
-**Gauvara. (2026). DIC-ITSM (Version 1.0.0). Zenodo.**
+**Arya, Devano. (2026). DIC-ITSM (Version 1.0.0). Zenodo.**
 
 https://doi.org/10.5281/zenodo.25693746
 
