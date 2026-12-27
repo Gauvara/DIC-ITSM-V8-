@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Local analysis outputs
+hasil_itsm/
+output/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store

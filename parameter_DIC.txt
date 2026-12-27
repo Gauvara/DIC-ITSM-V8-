@@ -1,0 +1,17 @@
+DIC-ITSM | PARAMETER ANALISIS
+Format: key = value | satuan parameter mengikuti label GUI
+unit = mm
+scale_unit_per_px = 0.211306
+specimen_height = 140.0
+Su = 15.0
+Sp = 10.0
+SR = 8.0
+CK = 0.9
+Ps = 0.0
+Sr = 1
+BO = 1.0
+Lm = 0.5
+strain_kind = engineering
+mode = cumulative
+crack_direction = auto
+reference_policy = cumulative reference file (see reference filename)

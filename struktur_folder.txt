@@ -1,0 +1,125 @@
+Folder PATH listing for volume New Volume
+Volume serial number is CA5C-40C2
+D:.
+|   Calibration.py
+|   dic_engine.py
+|   dic_itsm_app.py
+|   dic_report.py
+|   itsm_client.py
+|   pelaksana_lokal.py
+|   penyusun_prompt.py
+|   pip
+|   README.md
+|   requirements.txt
+|   run.bat
+|   run.sh
+|   struktur_folder.txt
+|   uji_lokal.py
+|   uji_otomatis.py
+|   uji_server_tiruan.py
+|   
++---examples
+|       frame_00_t50.0s.jpeg
+|       frame_01_t52.5s.jpeg
+|       frame_02_t55.0s.jpeg
+|       
++---hasil_itsm
+|   +---20261225_112203
+|   |   |   data_img_01_deformasi_frame_00_t51.0s.csv
+|   |   |   data_img_02_deformasi_frame_00_t51.5s.csv
+|   |   |   hasil_analisis_DIC.xlsx
+|   |   |   jawaban.md
+|   |   |   kontur_ringkas_img_01_deformasi_frame_00_t51.0s.png
+|   |   |   kontur_ringkas_img_02_deformasi_frame_00_t51.5s.png
+|   |   |   peta_ringkas_img_01_deformasi_frame_00_t51.0s.png
+|   |   |   peta_ringkas_img_02_deformasi_frame_00_t51.5s.png
+|   |   |   
+|   |   \---foto_individu
+|   |       +---img_01_deformasi_frame_00_t51.0s
+|   |       |   +---kontur
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_exx.png
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_exy.png
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_eyy.png
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_u.png
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_u_total.png
+|   |       |   |       img_01_deformasi_frame_00_t51.0s_kontur_v.png
+|   |       |   |       
+|   |       |   \---peta
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_exx.png
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_exy.png
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_eyy.png
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_u.png
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_u_total.png
+|   |       |           img_01_deformasi_frame_00_t51.0s_peta_v.png
+|   |       |           
+|   |       \---img_02_deformasi_frame_00_t51.5s
+|   |           +---kontur
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_exx.png
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_exy.png
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_eyy.png
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_u.png
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_u_total.png
+|   |           |       img_02_deformasi_frame_00_t51.5s_kontur_v.png
+|   |           |       
+|   |           \---peta
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_exx.png
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_exy.png
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_eyy.png
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_u.png
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_u_total.png
+|   |                   img_02_deformasi_frame_00_t51.5s_peta_v.png
+|   |                   
+|   \---20261225_112307
+|       |   data_img_01_deformasi_frame_00_t51.0s.csv
+|       |   data_img_02_deformasi_frame_00_t51.5s.csv
+|       |   hasil_analisis_DIC.xlsx
+|       |   jawaban.md
+|       |   kontur_ringkas_img_01_deformasi_frame_00_t51.0s.png
+|       |   kontur_ringkas_img_02_deformasi_frame_00_t51.5s.png
+|       |   peta_ringkas_img_01_deformasi_frame_00_t51.0s.png
+|       |   peta_ringkas_img_02_deformasi_frame_00_t51.5s.png
+|       |   
+|       \---foto_individu
+|           +---img_01_deformasi_frame_00_t51.0s
+|           |   +---kontur
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_exx.png
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_exy.png
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_eyy.png
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_u.png
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_u_total.png
+|           |   |       img_01_deformasi_frame_00_t51.0s_kontur_v.png
+|           |   |       
+|           |   \---peta
+|           |           img_01_deformasi_frame_00_t51.0s_peta_exx.png
+|           |           img_01_deformasi_frame_00_t51.0s_peta_exy.png
+|           |           img_01_deformasi_frame_00_t51.0s_peta_eyy.png
+|           |           img_01_deformasi_frame_00_t51.0s_peta_u.png
+|           |           img_01_deformasi_frame_00_t51.0s_peta_u_total.png
+|           |           img_01_deformasi_frame_00_t51.0s_peta_v.png
+|           |           
+|           \---img_02_deformasi_frame_00_t51.5s
+|               +---kontur
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_exx.png
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_exy.png
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_eyy.png
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_u.png
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_u_total.png
+|               |       img_02_deformasi_frame_00_t51.5s_kontur_v.png
+|               |       
+|               \---peta
+|                       img_02_deformasi_frame_00_t51.5s_peta_exx.png
+|                       img_02_deformasi_frame_00_t51.5s_peta_exy.png
+|                       img_02_deformasi_frame_00_t51.5s_peta_eyy.png
+|                       img_02_deformasi_frame_00_t51.5s_peta_u.png
+|                       img_02_deformasi_frame_00_t51.5s_peta_u_total.png
+|                       img_02_deformasi_frame_00_t51.5s_peta_v.png
+|                       
+\---__pycache__
+        dic_engine.cpython-313.pyc
+        dic_report.cpython-313.pyc
+        itsm_client.cpython-313.pyc
+        pelaksana_lokal.cpython-313.pyc
+        penyusun_prompt.cpython-313.pyc
+        
+
+ dic_addons.py - laporan TXT, COD, perbandingan CSV, dan video
